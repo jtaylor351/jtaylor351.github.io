@@ -12,8 +12,9 @@ I am a Postdoctoral Research Fellow at the University of Michigan’s School of 
 
 My research examines how **Artists and LGBTQ+ Communities** navigate, shape, and are shaped by sociotechnical systems, including generative AI and social media. In doing so, I study and question dominant values embedded in the design of technologies. My most recent research examines the [cultural consequences of aesthetic evaluation](https://arxiv.org/abs/2601.09896) and [the future of artistic labor](https://doi.org/10.1145/3772363.3799003).
 
-**Research Interests**: Human-Computer Interaction, Critical AI Studies, Science & Technology Studies, Queer Computing
+**Research Interests**: Human-Computer Interaction, Responsible AI, Science & Technology Studies, Queer Computing
 
+**I am on the job market looking for Tenure-Track Assistant Professor positions**
 
 Selected Publications
 ------
