@@ -65,5 +65,4 @@ Selected Teaching
 CV
 ------
 
-
-Updated <a onclick="gtag('event', 'view_cv')" href="https://drive.google.com/file/d/1HD8eyg5iU8DrgyTSO8kUIUrGJ10e8eDO/view?usp=sharing">CV</a> (last edited July 2026)
+Updated <a onclick="gtag('event', 'view_cv')" href="https://drive.google.com/file/d/1YHlq8QrqgEbUB02Wi4Vl55kRPQrCquD-/view?usp=sharing">CV</a> (Last Edited November 2026)
